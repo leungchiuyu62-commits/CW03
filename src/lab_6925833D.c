@@ -2,8 +2,8 @@
 #include <stdlib.h>
 #include <string.h>
 
-#define FILE_1_PATH "src/file_1.txt"
-#define FILE_2_PATH "src/file_2.txt"
+#define FILE_1_PATH "../src/file_1.txt"
+#define FILE_2_PATH "../src/file_2.txt"
 
 #define MAX_LINE_LEN 1000
 
